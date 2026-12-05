@@ -132,9 +132,9 @@ The complete Python code used to prepare the datasets and create the central and
 ## The Data and Methods
 
 <div class="left">
-{% include elements/button.html link="https://github.com/madison01108/madison01108.github.io/blob/main/IDPH_Hospital_Directory.csv" text="The Data" %}
+{% include elements/buttossn.html link="https://github.com/madison01108/madison01108.github.io/blob/main/IDPH_Hospital_Directory.csv" text="The Data" %}
 </div>
 
 <div class="right">
-{% include elements/button.html link="https://github.com/madison01108/madison01108.github.io/blob/main/python_notebooks/healthcare_analysis.ipynb" text="The Analysis" %}
+{% include elements/button.html link="https://github.com/madison01108/madison01108.github.io/blob/main/python_notebooks/hospital_analysis.ipynb" text="The Analysis" %}
 </div>
